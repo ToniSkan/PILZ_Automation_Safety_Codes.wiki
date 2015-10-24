@@ -10,4 +10,6 @@ To RUN PSS4000 codes:
 7) Assign the main Program Prg to Hardware FS Resource Task
 8) Perform I/O Mapping according to electrical layouts
 9) Build and Download to your Hardware.
+
+
 ----------------------------------------------------------------------------------------------------
